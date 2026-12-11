@@ -1,0 +1,23 @@
+{
+  "title": "Keccak-f[1600] Zero-NOT Boolean Circuits (5-Point Pareto Frontier: 176,640 Gates / GD=144)",
+  "upload_type": "software",
+  "description": "<p>Five verified zero-NOT, zero-dead-gate straight-line Boolean circuits over {AND, XOR, XNOR} for the full 24-round FIPS 202 Keccak-f[1600] permutation. At the standard 38,400-AND / AD=24 multiplicative footprint, the frontier reaches 176,640 total gates at GD=169 (-15,446 gates and -24 gate depth vs Bristol Fashion Keccak_f.txt's 192,086 gates / GD=193 / 38,486 INV) and 144 total gate depth (-49 levels, 6 levels/round) at 223,040 gates, using polarity-shifted 13-gate and 14-gate zero-NOT chi5 circuits with cyclic row scheduling and depth-4 theta trees.</p>",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "Keccak",
+    "Keccak-f[1600]",
+    "SHA-3",
+    "FIPS 202",
+    "Boolean circuit",
+    "AND-depth",
+    "Bristol Fashion",
+    "MPC",
+    "FHE"
+  ],
+  "version": "1.0.0"
+}

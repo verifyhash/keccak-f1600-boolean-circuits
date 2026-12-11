@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use these Keccak-f[1600] Boolean circuits, please cite this release."
+title: "Keccak-f[1600] Zero-NOT Boolean Circuits (5-Point Pareto Frontier: 176,640 Gates / GD=144)"
+version: "1.0.0"
+date-released: "2026-12-12"
+authors:
+  - name: "VerifyHash"
+license: "MIT"
+repository-code: "https://github.com/verifyhash/keccak-f1600-boolean-circuits"
